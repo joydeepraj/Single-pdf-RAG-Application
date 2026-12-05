@@ -1,15 +1,14 @@
-# Multi-PDF Document RAG Application
+# Single-PDF Document RAG Application
 
-A Streamlit RAG application that indexes multiple PDF files together using FAISS and answers questions with OpenAI models.
+A Streamlit RAG application that indexes a PDF file using FAISS and answers questions with OpenAI models.
 
 ## Features
-- Upload multiple PDFs in one session.
+- Upload one PDF in one session.
 - Extract and split PDF pages into overlapping chunks.
 - Preserve source filenames and page numbers.
-- Build one combined FAISS index using `text-embedding-3-small`.
+- Build one FAISS index using `text-embedding-3-small`.
 - Chat-style interface using `gpt-4o-mini`.
 - Reset the old index and conversation when the selected PDF collection changes.
-- Show retrieved source PDF names and page numbers.
 
 ## Run locally
 
@@ -48,7 +47,7 @@ Never commit `.env` or a real API key.
 
 ## Publish to GitHub
 
-1. Create a new **private** repository on GitHub, e.g. `multi-pdf-rag-app`.
+1. Create a new **private** repository on GitHub, e.g. `single-pdf-rag-app`.
 2. Open a terminal in this project folder and run:
 
 ```bash
@@ -56,7 +55,7 @@ git init
 git add .
 git commit -m "Initial multi-PDF RAG application"
 git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/multi-pdf-rag-app.git
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/single-pdf-rag-app.git
 git push -u origin main
 ```
 
